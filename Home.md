@@ -13,3 +13,7 @@ If you want to stream this to a cloud provider there is at least a logspout-clou
 
 => My task: fork, relate, modernize with CDK, sample in CW context.
 
+Also see:
+- https://github.com/influxdata/telegraf/tree/master/plugins/inputs/docker
+
+
