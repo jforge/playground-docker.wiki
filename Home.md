@@ -15,5 +15,9 @@ If you want to stream this to a cloud provider there is at least a logspout-clou
 
 Also see:
 - https://github.com/influxdata/telegraf/tree/master/plugins/inputs/docker
+- https://docs.aws.amazon.com/cdk/api/latest/docs/aws-logs-readme.html
+- https://github.com/mojaloop/forensic-logging-sidecar
+- https://aws.amazon.com/de/premiumsupport/knowledge-center/cloudwatch-docker-container-logs-proxy/
+- https://github.com/apocas/dockerode
 
 
