@@ -1,5 +1,9 @@
 # Some additional references to docker and related resources
 
+## Let's play with docker
+
+- https://labs.play-with-docker.com/
+
 ## Some details about volumes
 
 - https://stackoverflow.com/questions/21597463/how-to-port-data-only-volumes-from-one-host-to-another
